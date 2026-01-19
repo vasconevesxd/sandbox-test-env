@@ -1,0 +1,11 @@
+# LLM Provider (openai | anthropic | groq)
+provider: openai
+
+# Default model to use (silent mode)
+model: gpt-4o-mini
+
+# Agent preset (strict | balanced | permissive)
+agent_preset: balanced
+
+# Enable interactive mode by default
+interactive: false
