@@ -6,7 +6,7 @@ import HelloWorld from './components/HelloWorld.vue'
   <div>
 
   </div>
-  <HelloWorlsd msg="Vite + Vue" />
+  <HelloWorld msg="Vite + Vue" />
 </template>
 
 <style scoped>
